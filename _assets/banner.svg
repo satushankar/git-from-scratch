@@ -12,6 +12,6 @@
     <rect x="695" y="175" width="150" height="50" rx="8" fill="#da3633"/><text x="770" y="207" text-anchor="middle" fill="#fff">HEAD</text>
   </g>
   <text x="900" y="198" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#3fb950">✓ git fsck --strict</text>
-  <text x="900" y="228" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#3fb950">✓ 14 tests pass</text>
+  <text x="900" y="228" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#3fb950">✓ 15 tests pass</text>
   <text x="60" y="270" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#8b949e">Tutorial: init · add · commit · status · diff · push    Beyond it: subfolders · log · checkout</text>
 </svg>

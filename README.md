@@ -98,7 +98,7 @@ $ git status --short
 (clean: real git accepts our index)
 ```
 
-The tests check both directions automatically: real git reads our repository (`fsck --strict`, `log`, `ls-tree`, `status`), and pygit reads a repository made by real git (`log`, trees, index). They also give the pack file that `push` would send to `git index-pack` and `git verify-pack`.
+The tests check both directions automatically: real git reads our repository (`fsck --strict`, `log`, `ls-tree`, `status`), and pygit reads a repository made by real git (`log`, trees, index). Our trees match real `git write-tree` byte for byte, including the rule that sorts a folder as if its name ends with `/`. They also give the pack file that `push` would send to `git index-pack` and `git verify-pack`.
 
 ## Run it
 
@@ -128,7 +128,7 @@ python -m unittest discover tests -v
 
 ```
 pygit.py            Part 1: tutorial · Part 2: subfolders, log, checkout · command line
-tests/test_pygit.py 14 tests, each in a temp folder
+tests/test_pygit.py 15 tests, each in a temp folder
 _assets/banner.svg
 LICENSE             MIT (includes Ben Hoyt's notice for the adapted part)
 ```

@@ -124,6 +124,13 @@ class PygitTest(unittest.TestCase):
         tree = pygit.parse_commit(pygit.read_object(pygit.get_head_commit())[1])['tree']
         self.assertEqual(set(pygit.flatten_tree(tree)), {'top.txt', 'a/b/c.txt', 'a/x.txt'})
 
+    @unittest.skipUnless(HAS_GIT, 'git not installed')
+    def test_tree_sort_matches_real_git(self):
+        """Git sorts a folder as if its name ends with '/': 'foo.txt' comes before 'foo/'."""
+        self.commit_files({'foo.txt': 'a\n', 'foo/x.txt': 'b\n'}, 'sort rule')
+        self.assertEqual(pygit.write_tree(), git('write-tree').strip())
+        git('fsck', '--full', '--strict')
+
     def test_log(self):
         first = self.commit_files({'a.txt': '1\n'}, 'first commit')
         second = self.commit_files({'a.txt': '2\n'}, 'second commit')

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <rect width="1200" height="300" fill="#0d1117"/>
+  <text x="60" y="90" font-family="Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#f0f6fc">git-from-scratch</text>
+  <text x="60" y="135" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#8b949e">How does Git really save my work? A small Git in pure Python.</text>
+  <g font-family="Menlo, monospace" font-size="20">
+    <rect x="60" y="175" width="150" height="50" rx="8" fill="#1f6feb"/><text x="135" y="207" text-anchor="middle" fill="#fff">add</text>
+    <text x="225" y="207" fill="#8b949e">→</text>
+    <rect x="255" y="175" width="150" height="50" rx="8" fill="#238636"/><text x="330" y="207" text-anchor="middle" fill="#fff">index</text>
+    <text x="420" y="207" fill="#8b949e">→</text>
+    <rect x="450" y="175" width="200" height="50" rx="8" fill="#8957e5"/><text x="550" y="207" text-anchor="middle" fill="#fff">blob·tree·commit</text>
+    <text x="665" y="207" fill="#8b949e">→</text>
+    <rect x="695" y="175" width="150" height="50" rx="8" fill="#da3633"/><text x="770" y="207" text-anchor="middle" fill="#fff">HEAD</text>
+  </g>
+  <text x="900" y="198" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#3fb950">✓ git fsck --strict</text>
+  <text x="900" y="228" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#3fb950">✓ 14 tests pass</text>
+  <text x="60" y="270" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#8b949e">Tutorial: init · add · commit · status · diff · push    Beyond it: subfolders · log · checkout</text>
+</svg>

@@ -148,3 +148,4 @@ LICENSE             MIT (includes Ben Hoyt's notice for the adapted part)
 5. gpt-from-scratch
 6. rag-from-scratch
 7. **git-from-scratch** (this one)
+8. [docker-from-scratch](https://github.com/satushankar/docker-from-scratch)
